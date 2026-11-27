@@ -637,3 +637,26 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+
+//commoand to clear 
+1. Close Google Chrome
+taskkill /F /IM chrome.exe
+    2: Clear Chrome browsing history
+    del /F /Q "%LOCALAPPDATA%\Google\Chrome\User Data\Default\History"
+    3: Clear cache
+    rmdir /S /Q "%LOCALAPPDATA%\Google\Chrome\User Data\Default\Cache"
+    4: Clear cookies
+    del /F /Q "%LOCALAPPDATA%\Google\Chrome\User Data\Default\Network\Cookies"
+    5: Clear saved website data
+    rmdir /S /Q "%LOCALAPPDATA%\Google\Chrome\User Data\Default\Code Cache"
+rmdir /S /Q "%LOCALAPPDATA%\Google\Chrome\User Data\Default\GPUCache"
+
+    //cmd clear
+    To clear the visible command history, use:
+    doskey /reinstall
+    
